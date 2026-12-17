@@ -4,7 +4,7 @@ logback = "1.6.6"
 exposed = "0.61.0"
 sqlite = "3.49.1.0"
 ortools = "9.15.6755"
-poi = "6.0.0"
+poi = "6.0.1"
 
 [libraries]
 logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
